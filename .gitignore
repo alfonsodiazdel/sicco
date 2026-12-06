@@ -4,3 +4,6 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 *.log
+
+# Configuración local del editor
+.claude/
